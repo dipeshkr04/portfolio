@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="460" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#060a17"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="460" rx="28" fill="url(#bg)"/>
+  <rect x="2" y="2" width="456" height="456" rx="26" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="370" cy="94" r="120" fill="#60a5fa" fill-opacity="0.1"/>
+  <rect x="36" y="38" width="176" height="32" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="52" y="59" fill="#60a5fa" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.4">02 // COMMUNITY</text>
+  <text x="36" y="198" fill="#ffffff" font-family="system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">OPEN SOURCE</text>
+  <text x="36" y="238" fill="rgba(255,255,255,0.72)" font-family="system-ui, sans-serif" font-size="19">Motion &amp; Gesture Hooks</text>
+  <rect x="36" y="310" width="388" height="118" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+  <path d="M62 396 C118 332, 162 406, 224 352 C282 302, 338 386, 398 334" stroke="#60a5fa" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

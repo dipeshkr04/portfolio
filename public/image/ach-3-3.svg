@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="460" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#080412"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="460" rx="28" fill="url(#bg)"/>
+  <rect x="2" y="2" width="456" height="456" rx="26" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="370" cy="94" r="120" fill="#c084fc" fill-opacity="0.1"/>
+  <rect x="36" y="38" width="176" height="32" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="52" y="59" fill="#c084fc" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.4">03 // STORAGE</text>
+  <text x="36" y="198" fill="#ffffff" font-family="system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">POSTGRES</text>
+  <text x="36" y="238" fill="rgba(255,255,255,0.72)" font-family="system-ui, sans-serif" font-size="19">Indexed Query Planner</text>
+  <line x1="88" y1="352" x2="220" y2="322" stroke="#c084fc" stroke-opacity="0.45" stroke-width="2.5"/>
+  <line x1="220" y1="322" x2="366" y2="358" stroke="#c084fc" stroke-opacity="0.45" stroke-width="2.5"/>
+  <line x1="88" y1="352" x2="178" y2="410" stroke="#c084fc" stroke-opacity="0.45" stroke-width="2.5"/>
+  <line x1="178" y1="410" x2="366" y2="358" stroke="#c084fc" stroke-opacity="0.45" stroke-width="2.5"/>
+  <circle cx="88" cy="352" r="14" fill="#c084fc"/>
+  <circle cx="220" cy="322" r="18" fill="#c084fc" fill-opacity="0.85"/>
+  <circle cx="178" cy="410" r="12" fill="#c084fc" fill-opacity="0.7"/>
+  <circle cx="366" cy="358" r="16" fill="#c084fc"/>
+</svg>

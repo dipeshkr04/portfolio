@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="420" viewBox="0 0 460 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="460" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#080412"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="460" rx="28" fill="url(#bg)"/>
+  <rect x="2" y="2" width="456" height="456" rx="26" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="370" cy="94" r="120" fill="#c084fc" fill-opacity="0.1"/>
+  <rect x="36" y="38" width="176" height="32" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="52" y="59" fill="#c084fc" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.4">03 // UPTIME</text>
+  <text x="36" y="198" fill="#ffffff" font-family="system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-1">99.98% SLA</text>
+  <text x="36" y="238" fill="rgba(255,255,255,0.72)" font-family="system-ui, sans-serif" font-size="19">Observability &amp; Traces</text>
+  <circle cx="348" cy="356" r="64" stroke="#c084fc" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="348" cy="356" r="42" stroke="#c084fc" stroke-width="3"/>
+  <path d="M332 356 L343 367 L366 344" stroke="#c084fc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="44" y="336" width="180" height="10" rx="5" fill="#c084fc" fill-opacity="0.5"/>
+  <rect x="44" y="362" width="136" height="10" rx="5" fill="rgba(255,255,255,0.2)"/>
+</svg>
